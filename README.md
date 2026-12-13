@@ -304,6 +304,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1578-minimum-time-to-make-rope-colorful](https://github.com/SHAKI-cell/LEETCODE_SOLUTION/tree/master/1578-minimum-time-to-make-rope-colorful) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/SHAKI-cell/LEETCODE_SOLUTION/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1647-minimum-deletions-to-make-character-frequencies-unique](https://github.com/SHAKI-cell/LEETCODE_SOLUTION/tree/master/1647-minimum-deletions-to-make-character-frequencies-unique) |
+| [1844-replace-all-digits-with-characters](https://github.com/SHAKI-cell/LEETCODE_SOLUTION/tree/master/1844-replace-all-digits-with-characters) |
 | [1927-sum-game](https://github.com/SHAKI-cell/LEETCODE_SOLUTION/tree/master/1927-sum-game) |
 | [2038-remove-colored-pieces-if-both-neighbors-are-the-same-color](https://github.com/SHAKI-cell/LEETCODE_SOLUTION/tree/master/2038-remove-colored-pieces-if-both-neighbors-are-the-same-color) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/SHAKI-cell/LEETCODE_SOLUTION/tree/master/2124-check-if-all-as-appears-before-all-bs) |
