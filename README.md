@@ -88,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/SHAKI-cell/LEETCODE_SOLUTION/tree/master/0033-search-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/SHAKI-cell/LEETCODE_SOLUTION/tree/master/0162-find-peak-element) |
 | [0268-missing-number](https://github.com/SHAKI-cell/LEETCODE_SOLUTION/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/SHAKI-cell/LEETCODE_SOLUTION/tree/master/0278-first-bad-version) |
 | [0300-longest-increasing-subsequence](https://github.com/SHAKI-cell/LEETCODE_SOLUTION/tree/master/0300-longest-increasing-subsequence) |
 | [1201-ugly-number-iii](https://github.com/SHAKI-cell/LEETCODE_SOLUTION/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/SHAKI-cell/LEETCODE_SOLUTION/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -674,4 +675,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/SHAKI-cell/LEETCODE_SOLUTION/tree/master/1201-ugly-number-iii) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/SHAKI-cell/LEETCODE_SOLUTION/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
